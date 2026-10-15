@@ -48,11 +48,11 @@ export function OrderSection() {
         <div className="flex flex-col gap-5 rounded-3xl border bg-card p-6 lg:col-span-2">
           <div className="flex items-center gap-4">
             <Image
-              src="/images/zar-product.jpeg"
-              alt=""
-              width={96}
-              height={128}
-              className="h-24 w-18 rounded-xl object-cover"
+                src="/images/zar-bottle.png"
+                alt=""
+                width={96}
+                height={120}
+                className="h-24 w-20 rounded-xl bg-white object-contain"
             />
             <div>
               <h3 className="text-xl font-black">مزيل البقع زار</h3>

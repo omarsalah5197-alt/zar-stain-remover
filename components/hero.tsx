@@ -57,12 +57,12 @@ export function Hero() {
         <div className="relative mx-auto w-full max-w-sm">
           <div className="absolute inset-6 rounded-full bg-primary-foreground/20 blur-3xl" aria-hidden="true" />
           <Image
-            src="/images/zar-product.jpeg"
+            src="/images/zar-bottle.png"
             alt="عبوة زار مزيل البقع الصعبة سعة 240 مل"
-            width={1200}
-            height={1600}
+            width={928}
+            height={1152}
             priority
-            className="relative aspect-[3/4] w-full rounded-3xl object-cover shadow-2xl ring-4 ring-primary-foreground/20"
+            className="relative aspect-[4/5] w-full rounded-3xl bg-white object-contain shadow-2xl ring-4 ring-primary-foreground/20"
           />
         </div>
       </div>
