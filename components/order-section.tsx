@@ -26,7 +26,8 @@ export function OrderSection() {
       '',
       `الاسم: ${data.get('name')}`,
       `رقم الموبايل: ${data.get('phone')}`,
-      `المحافظة: ${data.get('city')}`,
+      `المحافظة: ${data.get('governorate')}`,
+      `المدينة: ${data.get('city')}`,
       `العنوان: ${data.get('address')}`,
     ].join('\n')
     window.open(whatsappLink(message), '_blank', 'noopener,noreferrer')
@@ -129,10 +130,16 @@ export function OrderSection() {
               />
             </label>
           </div>
-          <label className="flex flex-col gap-2">
-            <span className="font-semibold">المحافظة</span>
-            <input name="city" required autoComplete="address-level1" className={inputClass} placeholder="مثال: القاهرة" />
-          </label>
+          <div className="grid gap-4 sm:grid-cols-2">
+            <label className="flex flex-col gap-2">
+              <span className="font-semibold">المحافظة</span>
+              <input name="governorate" required autoComplete="address-level1" className={inputClass} placeholder="مثال: القاهرة" />
+            </label>
+            <label className="flex flex-col gap-2">
+              <span className="font-semibold">المدينة</span>
+              <input name="city" required autoComplete="address-level2" className={inputClass} placeholder="مثال: مدينة نصر" />
+            </label>
+          </div>
           <label className="flex flex-col gap-2">
             <span className="font-semibold">العنوان بالتفصيل</span>
             <textarea
