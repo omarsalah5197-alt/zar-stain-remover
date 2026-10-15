@@ -7,21 +7,22 @@ const steps = [
 
 export function HowToUse() {
   return (
-    <section id="how" className="scroll-mt-20 bg-muted py-16 md:py-20">
+    <section id="how" className="scroll-mt-20 border-y bg-card py-16 md:py-24">
       <div className="mx-auto max-w-6xl px-4">
-        <h2 className="text-center text-3xl font-black md:text-4xl">طريقة الاستخدام</h2>
-        <ol className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <span className="text-sm font-bold text-accent">خطوات بسيطة</span>
+        <h2 className="mt-2 text-3xl font-black tracking-tight md:text-5xl">طريقة الاستخدام</h2>
+        <ol className="mt-10 grid gap-px overflow-hidden rounded-3xl border bg-border sm:grid-cols-2 lg:grid-cols-4">
           {steps.map((step, i) => (
-            <li key={step.title} className="flex flex-col gap-3 rounded-2xl bg-card p-6">
-              <span className="flex size-10 items-center justify-center rounded-full bg-primary text-lg font-black text-primary-foreground">
-                {i + 1}
+            <li key={step.title} className="flex flex-col gap-3 bg-card p-6">
+              <span className="text-5xl font-black text-muted-foreground/30" dir="ltr">
+                {String(i + 1).padStart(2, '0')}
               </span>
               <h3 className="text-xl font-bold">{step.title}</h3>
               <p className="leading-relaxed text-muted-foreground">{step.text}</p>
             </li>
           ))}
         </ol>
-        <p className="mt-6 text-center text-sm text-muted-foreground">
+        <p className="mt-6 text-sm text-muted-foreground">
           يُفضل تجربة المنتج على جزء صغير غير ظاهر من القماش قبل الاستخدام.
         </p>
       </div>

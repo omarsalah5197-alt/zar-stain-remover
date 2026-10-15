@@ -45,19 +45,19 @@ export function OrderSection() {
       </div>
 
       <div className="mt-10 grid gap-6 lg:grid-cols-5">
-        <div className="flex flex-col gap-5 rounded-3xl border bg-card p-6 lg:col-span-2">
+        <div className="flex flex-col gap-5 rounded-3xl border bg-card p-6 lg:col-span-2 lg:sticky lg:top-24 lg:self-start">
           <div className="flex items-center gap-4">
             <Image
                 src="/images/zar-bottle.png"
                 alt=""
                 width={96}
                 height={120}
-                className="h-24 w-20 rounded-xl bg-white object-contain"
+                className="h-24 w-20 rounded-xl bg-muted object-contain mix-blend-multiply"
             />
             <div>
               <h3 className="text-xl font-black">مزيل البقع زار</h3>
               <p className="text-muted-foreground">عبوة {PRODUCT.size}</p>
-              <p className="mt-1 text-lg font-bold text-primary">{PRODUCT.price} جنيه</p>
+              <p className="mt-1 text-lg font-bold text-accent">{PRODUCT.price} جنيه</p>
             </div>
           </div>
 
@@ -97,7 +97,7 @@ export function OrderSection() {
             </div>
             <div className="flex justify-between border-t pt-3 text-xl">
               <dt className="font-bold">الإجمالي</dt>
-              <dd className="font-black text-primary">{total} جنيه</dd>
+              <dd className="font-black text-accent">{total} جنيه</dd>
             </div>
           </dl>
 

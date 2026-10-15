@@ -6,8 +6,8 @@ export function SiteFooter() {
     <>
       <footer className="bg-foreground pb-24 pt-10 text-background md:pb-10">
         <div className="mx-auto flex max-w-6xl flex-col items-center gap-3 px-4 text-center">
-          <span className="rounded-lg bg-primary px-3 py-1 text-lg font-black tracking-widest text-primary-foreground" dir="ltr">
-            ZAR
+          <span className="text-2xl font-black tracking-[0.2em]" dir="ltr">
+            ZAR<span className="text-accent">.</span>
           </span>
           <p className="text-background/80">مزيل جميع أنواع البقع الصعبة</p>
           <p className="text-sm text-background/60">

@@ -1,69 +1,88 @@
 import Image from 'next/image'
-import { Banknote, Truck, Droplets } from 'lucide-react'
+import { ArrowLeft, Banknote, Truck, Droplets, Star } from 'lucide-react'
 import { PRODUCT } from '@/lib/product'
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden bg-primary text-primary-foreground">
-      <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-12 md:grid-cols-2 md:py-20">
-        <div className="flex flex-col gap-6">
-          <span className="w-fit rounded-full bg-primary-foreground/15 px-4 py-1 text-sm font-semibold">
-            الدفع عند الاستلام
+    <section className="mx-auto max-w-6xl px-4 pb-16 pt-8 md:pb-24 md:pt-14">
+      <div className="grid items-center gap-10 md:grid-cols-2 md:gap-14">
+        <div className="flex flex-col gap-7">
+          <span className="flex w-fit items-center gap-2 rounded-full border bg-card px-4 py-1.5 text-sm font-semibold">
+            <span className="size-2 rounded-full bg-accent" aria-hidden="true" />
+            الدفع عند الاستلام - شحن لكل مصر
           </span>
-          <h1 className="text-balance text-4xl font-black leading-tight md:text-6xl">
-            {'زار.. مزيل جميع أنواع البقع الصعبة'}
+
+          <h1 className="text-balance text-5xl font-black leading-[1.15] tracking-tight md:text-7xl">
+            {'وداعاً'} <span className="text-accent">للبقع</span> {'الصعبة'}
           </h1>
-          <p className="text-pretty text-lg leading-relaxed text-primary-foreground/85">
-            يزيل بقع الزيت والشاي والحبر والشحم والمكياج من على الأقمشة والمفروشات والأنتريهات والمراتب بسهولة.
+
+          <p className="max-w-md text-pretty text-lg leading-relaxed text-muted-foreground">
+            زار بيشيل بقع الزيت والشاي والحبر والشحم والمكياج من الأقمشة والمفروشات والأنتريهات والمراتب في دقايق.
           </p>
 
-          <div className="flex items-end gap-3">
-            <span className="text-5xl font-black">{PRODUCT.price}</span>
-            <span className="pb-1 text-xl font-bold">جنيه</span>
-            <span className="pb-1.5 text-sm text-primary-foreground/75">/ عبوة {PRODUCT.size}</span>
+          <div className="flex items-baseline gap-2">
+            <span className="text-5xl font-black tracking-tight">{PRODUCT.price}</span>
+            <span className="text-xl font-bold">جنيه</span>
+            <span className="text-sm text-muted-foreground">/ عبوة {PRODUCT.size}</span>
           </div>
 
           <div className="flex flex-wrap gap-3">
             <a
               href="#order"
-              className="rounded-full bg-primary-foreground px-8 py-3 text-lg font-bold text-primary transition-transform hover:scale-[1.02]"
+              className="group flex items-center gap-2 rounded-full bg-primary px-7 py-3.5 text-lg font-bold text-primary-foreground transition-transform hover:-translate-y-0.5"
             >
               اطلب دلوقتي
+              <ArrowLeft className="size-5 transition-transform group-hover:-translate-x-1" aria-hidden="true" />
             </a>
             <a
               href="#how"
-              className="rounded-full border border-primary-foreground/40 px-8 py-3 text-lg font-bold transition-colors hover:bg-primary-foreground/10"
+              className="rounded-full border bg-card px-7 py-3.5 text-lg font-bold transition-colors hover:bg-muted"
             >
               طريقة الاستخدام
             </a>
           </div>
 
-          <ul className="grid grid-cols-3 gap-3 pt-2 text-sm">
-            <li className="flex flex-col items-center gap-1 rounded-xl bg-primary-foreground/10 p-3 text-center">
-              <Droplets className="size-5" aria-hidden="true" />
-              <span>عبوة {PRODUCT.size}</span>
+          <ul className="flex flex-wrap gap-x-6 gap-y-3 border-t pt-6 text-sm font-semibold text-muted-foreground">
+            <li className="flex items-center gap-2">
+              <Droplets className="size-4 text-foreground" aria-hidden="true" />
+              عبوة {PRODUCT.size}
             </li>
-            <li className="flex flex-col items-center gap-1 rounded-xl bg-primary-foreground/10 p-3 text-center">
-              <Truck className="size-5" aria-hidden="true" />
-              <span>شحن {PRODUCT.shipping} جنيه</span>
+            <li className="flex items-center gap-2">
+              <Truck className="size-4 text-foreground" aria-hidden="true" />
+              شحن {PRODUCT.shipping} جنيه
             </li>
-            <li className="flex flex-col items-center gap-1 rounded-xl bg-primary-foreground/10 p-3 text-center">
-              <Banknote className="size-5" aria-hidden="true" />
-              <span>ادفع عند الاستلام</span>
+            <li className="flex items-center gap-2">
+              <Banknote className="size-4 text-foreground" aria-hidden="true" />
+              ادفع عند الاستلام
             </li>
           </ul>
         </div>
 
-        <div className="relative mx-auto w-full max-w-sm">
-          <div className="absolute inset-6 rounded-full bg-primary-foreground/20 blur-3xl" aria-hidden="true" />
-          <Image
-            src="/images/zar-bottle.png"
-            alt="عبوة زار مزيل البقع الصعبة سعة 240 مل"
-            width={928}
-            height={1152}
-            priority
-            className="relative aspect-[4/5] w-full rounded-3xl bg-white object-contain shadow-2xl ring-4 ring-primary-foreground/20"
-          />
+        <div className="relative">
+          <div className="relative overflow-hidden rounded-[2rem] bg-muted">
+            <Image
+              src="/images/zar-bottle.png"
+              alt="عبوة زار مزيل البقع الصعبة سعة 240 مل"
+              width={928}
+              height={1152}
+              priority
+              className="aspect-[4/5] w-full object-contain mix-blend-multiply"
+            />
+          </div>
+
+          <div className="absolute -bottom-5 right-5 flex items-center gap-3 rounded-2xl border bg-card px-4 py-3 shadow-xl shadow-foreground/5">
+            <div className="flex text-accent" aria-hidden="true">
+              {Array.from({ length: 5 }).map((_, i) => (
+                <Star key={i} className="size-4 fill-current" />
+              ))}
+            </div>
+            <span className="text-sm font-bold">نتيجة من أول رشة</span>
+          </div>
+
+          <div className="absolute left-5 top-5 rounded-2xl bg-primary px-4 py-3 text-primary-foreground">
+            <span className="block text-xs opacity-70">العبوة</span>
+            <span className="text-lg font-black">{PRODUCT.size}</span>
+          </div>
         </div>
       </div>
     </section>

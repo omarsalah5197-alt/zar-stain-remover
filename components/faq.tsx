@@ -11,12 +11,12 @@ const faqs = [
 
 export function Faq() {
   return (
-    <section id="faq" className="scroll-mt-20 bg-muted py-16 md:py-20">
+    <section id="faq" className="scroll-mt-20 py-16 md:py-24">
       <div className="mx-auto max-w-3xl px-4">
-        <h2 className="text-center text-3xl font-black md:text-4xl">أسئلة شائعة</h2>
+        <h2 className="text-center text-3xl font-black tracking-tight md:text-5xl">أسئلة شائعة</h2>
         <div className="mt-10 flex flex-col gap-3">
           {faqs.map((item) => (
-            <details key={item.q} className="group rounded-2xl bg-card p-5">
+            <details key={item.q} className="group rounded-2xl border bg-card p-5">
               <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-lg font-bold">
                 {item.q}
                 <ChevronDown className="size-5 shrink-0 transition-transform group-open:rotate-180" aria-hidden="true" />
