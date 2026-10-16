@@ -3,8 +3,8 @@ export const PRODUCT = {
   price: 120,
   shipping: 50,
   size: '240 مل',
-  whatsappDisplay: '01127068962',
-  whatsappIntl: '201127068962',
+  whatsappDisplay: '01287101935',
+  whatsappIntl: '201287101935',
 } as const
 
 export function whatsappLink(message: string) {
