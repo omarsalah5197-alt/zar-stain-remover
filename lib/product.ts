@@ -1,7 +1,7 @@
 export const PRODUCT = {
   name: 'زار',
   price: 120,
-  shipping: 50,
+  shipping: 80,
   size: '240 مل',
   whatsappDisplay: '01287101935',
   whatsappIntl: '201287101935',
