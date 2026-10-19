@@ -61,12 +61,12 @@ export function Hero() {
         <div className="relative">
           <div className="relative overflow-hidden rounded-[2rem] bg-muted">
             <Image
-              src="/images/zar-bottle.png"
+              src="/images/zar-product-new.jpeg"
               alt="عبوة زار مزيل البقع الصعبة سعة 240 مل"
               width={928}
               height={1152}
               priority
-              className="aspect-[4/5] w-full object-contain mix-blend-multiply"
+              className="aspect-[4/5] w-full object-cover mix-blend-multiply"
             />
           </div>
 

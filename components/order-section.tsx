@@ -49,7 +49,7 @@ export function OrderSection() {
         <div className="flex flex-col gap-5 rounded-3xl border bg-card p-6 lg:col-span-2 lg:sticky lg:top-24 lg:self-start">
           <div className="flex items-center gap-4">
             <Image
-                src="/images/zar-bottle.png"
+                src="/images/zar-product-new.jpeg"
                 alt=""
                 width={96}
                 height={120}
