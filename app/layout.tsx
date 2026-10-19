@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'زار | مزيل جميع أنواع البقع الصعبة',
     description: 'عبوة 240 مل بـ 120 جنيه - الدفع عند الاستلام',
-    images: ['/images/zar-bottle.png'],
+    images: ['/images/zar-product-new.jpeg'],
     locale: 'ar_EG',
   },
 }
