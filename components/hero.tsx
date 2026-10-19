@@ -66,7 +66,7 @@ export function Hero() {
               width={928}
               height={1152}
               priority
-              className="aspect-[4/5] w-full object-contain mix-blend-multiply"
+              className="aspect-[4/5] w-full object-cover mix-blend-multiply"
             />
           </div>
 
