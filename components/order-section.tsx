@@ -51,8 +51,8 @@ export function OrderSection() {
             <Image
                 src="/images/zar-product-new.jpeg"
                 alt=""
-                width={96}
-                height={120}
+                width={135px}
+                height={100px}
                 className="h-24 w-20 rounded-xl bg-muted object-contain mix-blend-multiply"
             />
             <div>
