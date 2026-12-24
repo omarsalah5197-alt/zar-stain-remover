@@ -1,4 +1,4 @@
-:HL["/azar-stain-remover-website/nx/static/chunks/00g597wda-z5h.css","style"]
+:HL["/azar-stain-remover/nx/static/chunks/00g597wda-z5h.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
 0:{"b":"onFMU7WkkVV6LMKZgu9w1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
